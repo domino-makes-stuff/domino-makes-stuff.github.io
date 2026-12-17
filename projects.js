@@ -74,7 +74,7 @@ const PROJECTS = [
       'Weighed steel, aluminum, and nylon fasteners to choose swaps. With the panels and the simplification, total weight fell from 17.3 to 12.8 lb.',
       'Matched material to load: the intake started in aluminum (it bent on hits), moved to polycarbonate (too floppy), and ended as a mix with polycarbonate at the hit points and aluminum along the length.',
       'Added a pair of arms that steal rings from opposing robots in autonomous, so the smaller robot gained a capability instead of losing one.',
-      'Coded odometry and PID control, and experimented with Monte Carlo localization and pure pursuit.'
+      'Coded odometry and PID control, and researched and simulated Monte Carlo localization (not deployed on the robot).'
     ],
     details: [
       'Arizona State Champion (Skills and Teamwork). VEX World Championship: division eliminations and the Judges Award.',
