@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dominic Alamsjah</title>
+<meta name="claude:search" content="Interactive engineering portfolio for Dominic Alamsjah, a mechanical engineering student. A hero tentacle follows the cursor, and eight filterable project cards open into photo and video galleries covering a continuum robot, a VEX IQ swerve drive, VEX and FTC competition robots, a robotic arm, and a rocket simulation. Light ocean look with deep-blue text and teal accents.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1b33'/%3E%3Cpath d='M9 24 C9 14 20 16 22 7' stroke='%23ff5a1f' stroke-width='3.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Public+Sans:wght@400;500;600&family=Sora:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><b>DA</b>Dominic Alamsjah</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#record">Record</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="cta" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="mono">Mechanical engineering &middot; Arizona State University</span>
+      <h1>Dominic Alamsjah</h1>
+      <p class="lead">I build robots, then <span class="hl">test</span> them until they work.</p>
+      <p class="sub">Five competition seasons, a custom swerve drive, and a tendon-driven continuum robot in an ASU research lab. I like problems where the design has to survive real hardware.</p>
+      <div class="btns">
+        <a class="btn solid" href="#work">See my work</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/dominic-alamsjah-081839418/">LinkedIn</a>
+        <a class="btn ghost" href="#contact">Email me</a>
+      </div>
+    </div>
+    <div class="stage" id="stage">
+      <span class="tag mono">Live &middot; constant-curvature segment</span>
+      <canvas id="tent" aria-label="Animated tentacle that bends toward the cursor" role="img"></canvas>
+      <p class="hint">Move your cursor. The segment bends to reach it, like the one in my lab project.</p>
+      <div class="read"><span id="rk">&kappa; 0.0 m&#8315;&sup1;</span><span id="rb">0&deg;</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="Highlights">
+  <div class="wrap">
+    <div class="stat rv"><div class="n"><span data-count="2">2</span><em>&times;</em></div><div class="l">State champion<br>(VEX IQ and VRC)</div></div>
+    <div class="stat rv"><div class="n"><span data-count="2">2</span><em>&times;</em></div><div class="l">Build Award<br>at VEX Worlds</div></div>
+    <div class="stat rv"><div class="n"><span data-count="16">16</span><em>th</em></div><div class="l">World skills ranking,<br>best of my teams</div></div>
+    <div class="stat rv"><div class="n"><span data-count="55">55</span><em>%</em></div><div class="l">Motor bank volume cut<br>in the lab redesign</div></div>
+    <div class="stat rv"><div class="n sm">Undergrad researcher</div><div class="l">Robotic Actuators &amp; Dynamics Lab,<br>ASU, under Dr. Jiefeng Sun</div></div>
+  </div>
+</section>
+
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Selected work</h2>
+      <p>Eight projects. Filter by skill, then open any card for photos, video, and what I personally did.</p>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter projects by skill"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="sec record" id="record">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Competition record</h2>
+      <p>Robotics is where I learned to iterate: four or more robot versions a season, tested against real matches.</p>
+    </div>
+    <div class="cols">
+      <div class="col rv"><span class="mono">VEX IQ and VRC</span><h3>Team 8800T Desert Titans</h3>
+        <ul>
+          <li>Arizona State Champion, VRC High Stakes 2024&ndash;25 (Skills and Teamwork)</li>
+          <li>VEX IQ State Championship, 2022&ndash;23</li>
+          <li>VEX World Championship: division eliminations and the Judges Award</li>
+          <li>Two Build Awards at Worlds</li>
+          <li>16th in world skills</li>
+          <li>Qualified for Worlds all four VEX years</li>
+        </ul></div>
+      <div class="col rv"><span class="mono">FTC</span><h3>Team 12767 Catholic Master Builders</h3>
+        <ul>
+          <li>CAD and design lead on the shooter robot</li>
+          <li>Arizona FTC State Championship finalist</li>
+          <li>Reach Award, plus several other judged awards</li>
+          <li>PIDF flywheel, AprilTag vision, and odometry-based auto aim</li>
+        </ul></div>
+      <div class="col rv"><span class="mono">How I work</span><h3>Build, predict, test, record</h3>
+        <ul>
+          <li>Build something real</li>
+          <li>Predict its behavior analytically</li>
+          <li>Test the prediction against reality</li>
+          <li>Document what changed and why, including the failures and the clever ideas I scrapped for simpler ones</li>
+        </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="skills">
+  <div class="wrap">
+    <div class="about rv" style="margin-bottom:56px">
+      <h2 style="font-size:clamp(32px,4.6vw,54px);font-weight:700">About me</h2>
+      <div>
+        <p>I&rsquo;m a mechanical engineering student at Arizona State University. I learned engineering by building: VEX and FTC robots, a custom swerve drive, and now a continuum robot in an ASU research lab.</p>
+        <p>I want to work on robotics, mechatronics, and actuators, where mechanical design, electronics, and control all have to agree.</p>
+        <div class="edu"><b>Arizona State University</b>, B.S. Mechanical Engineering, expected May 2029. Barrett, The Honors College. 68 college credits completed with a 4.0 GPA.</div>
+      </div>
+    </div>
+    <div class="sec-head rv"><h2>Skills and tools</h2></div>
+    <div class="skills">
+      <div class="skill rv"><h3>Design and fabrication</h3><div class="list"><span>SolidWorks</span><span>Fusion 360</span><span>3D printing</span><span>TPU/PLA dual-material</span><span>PLA, PETG, ABS, TPU</span><span>CNC panel nesting</span><span>Manufacturing drawings</span><span>DFMEA</span></div></div>
+      <div class="skill rv"><h3>Controls and programming</h3><div class="list"><span>PID / PIDF</span><span>Odometry</span><span>Pure pursuit</span><span>Monte Carlo localization</span><span>Python</span><span>MATLAB</span><span>Arduino IDE</span><span>VEXcode</span><span>LeRobot</span></div></div>
+      <div class="skill rv"><h3>Electronics and embedded</h3><div class="list"><span>Teensy 4.1</span><span>ESP32-S3</span><span>CAN bus</span><span>BNO085 IMU</span><span>RobStride actuators</span><span>Feetech serial servos</span><span>Soldering</span><span>Crimping</span><span>Bench power supplies</span></div></div>
+      <div class="skill rv"><h3>Analysis and documentation</h3><div class="list"><span>Euler-method simulation</span><span>Motor and IMU data logging</span><span>CSV and plot analysis</span><span>Engineering notebooks</span><span>Lab presentations</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <h2 class="rv">Let&rsquo;s build something.</h2>
+    <p class="lead rv">I&rsquo;m looking for engineering internships and research roles in robotics, mechatronics, and actuator design.</p>
+    <a class="mail" id="mail" href="mailto:dominic.alamsjah@gmail.com">dominic.alamsjah@gmail.com</a>
+    <div class="btns">
+      <button class="btn solid" id="copy" type="button">Copy email</button>
+      <a class="btn ghost" href="https://www.linkedin.com/in/dominic-alamsjah-081839418/">LinkedIn</a>
+      <a class="btn ghost" href="Dominic-Alamsjah-Portfolio.pdf" target="_blank" rel="noopener">Portfolio PDF</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>&copy; 2026 Dominic Alamsjah</span><span>Built by hand, like most of what is on this page.</span></div></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" aria-hidden="true">
+  <div class="panel">
+    <div class="viewer">
+      <div class="stagev" id="m-stage"></div>
+      <button class="nb prev" id="m-prev" type="button" aria-label="Previous photo">&larr;</button>
+      <button class="nb next" id="m-next" type="button" aria-label="Next photo">&rarr;</button>
+      <div class="vbar"><div class="cap"><span id="m-cap"></span><span id="m-count"></span></div><div class="thumbs" id="m-thumbs"></div></div>
+    </div>
+    <div class="info" id="m-info">
+      <div class="top"><div><span class="mono" id="m-meta"></span><h2 id="m-title"></h2></div><button class="x" id="m-close" type="button" aria-label="Close project">&times;</button></div>
+      <div><h4>Outcome</h4><p class="outcome" id="m-outcome"></p></div>
+      <div><h4>What I did</h4><ul id="m-contrib"></ul></div>
+      <div><h4>Details and results</h4><ul id="m-details"></ul></div>
+      <div class="pn"><button id="m-pp" type="button"></button><button id="m-np" type="button" style="text-align:right"></button></div>
+    </div>
+  </div>
+</div>
+
+<script src="projects.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
